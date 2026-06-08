@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenIndus Control | Automatización Industrial Sostenible</title>
+  <meta name="description" content="Web ficticia de GreenIndus Control, empresa de automatización industrial, SCADA, robótica e IoT industrial.">
+
+  <!-- Bootstrap mediante CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Barra de progreso al hacer scroll -->
+  <div id="scrollProgress"></div>
+
+  <!-- Navegación con menú desplegable -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">
+        <span class="brand-icon">⬢</span> GreenIndus Control
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes somos</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menuServicios" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Servicios
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="menuServicios">
+              <li><a class="dropdown-item" href="#servicios">Automatización</a></li>
+              <li><a class="dropdown-item" href="#servicios">Robótica</a></li>
+              <li><a class="dropdown-item" href="#servicios">SCADA</a></li>
+              <li><a class="dropdown-item" href="#servicios">IoT industrial</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menuEmpresa" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Empresa
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="menuEmpresa">
+              <li><a class="dropdown-item" href="#soluciones">Soluciones</a></li>
+              <li><a class="dropdown-item" href="#proceso">Proceso de trabajo</a></li>
+              <li><a class="dropdown-item" href="#proyectos">Casos de éxito</a></li>
+              <li><a class="dropdown-item" href="#faq">Preguntas frecuentes</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-3">
+            <button id="modoBtn" class="btn btn-sm btn-outline-success">Modo oscuro</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative">
+      <div class="row min-vh-100 align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="eyebrow">Automatización industrial sostenible</p>
+          <h1 class="display-3 fw-bold hero-title">
+            Fábricas más inteligentes, eficientes y conectadas
+          </h1>
+          <p class="lead hero-text">
+            GreenIndus Control es una empresa ficticia que diseña soluciones de automatización,
+            robótica, SCADA e IoT industrial con una estética tecnológica y sostenible.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#contacto" class="btn btn-success btn-lg">Solicitar presupuesto</a>
+            <a href="#servicios" class="btn btn-outline-light btn-lg">Ver servicios</a>
+          </div>
+
+          <div class="hero-badges mt-4">
+            <span>PLC</span>
+            <span>Robótica</span>
+            <span>SCADA</span>
+            <span>IoT</span>
+            <span>Visión artificial</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card">
+            <img src="img/hero-factory.svg" class="img-fluid" alt="Fábrica inteligente con robots, sensores y paneles de control">
+            <div class="mini-panel">
+              <p class="mb-1">Estado de planta</p>
+              <strong>Producción estable · 98%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Estadísticas -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3">
+          <div class="stat-card">
+            <span class="counter" data-target="42">0</span>
+            <p>Proyectos simulados</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card">
+            <span class="counter" data-target="18">0</span>
+            <p>Líneas automatizadas</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card">
+            <span class="counter" data-target="30">0</span>
+            <p>Ahorro energético ficticio</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-card">
+            <span class="counter" data-target="24">0</span>
+            <p>Soporte técnico 24/7</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiénes somos -->
+  <section id="quienes-somos" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="img/team-control.svg" class="img-fluid rounded-4 shadow-soft" alt="Equipo técnico ficticio revisando una instalación industrial">
+        </div>
+
+        <div class="col-lg-6">
+          <p class="section-kicker">Quiénes somos</p>
+          <h2 class="section-title">Tecnología industrial con enfoque verde</h2>
+          <p>
+            Somos una empresa ficticia especializada en la mejora de procesos industriales mediante
+            automatización, digitalización y monitorización de datos.
+          </p>
+          <p>
+            Nuestro objetivo es ayudar a fábricas, almacenes y plantas de producción a reducir errores,
+            optimizar recursos y controlar sus instalaciones desde sistemas seguros y visuales.
+          </p>
+
+          <div class="row g-3 mt-3">
+            <div class="col-sm-6">
+              <div class="feature-pill">✓ Datos ficticios y seguros</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">✓ Diseño responsive</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">✓ Industria 4.0</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">✓ Accesibilidad básica</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section-padding soft-bg">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-kicker">Servicios</p>
+        <h2 class="section-title">Soluciones industriales a medida</h2>
+        <p class="section-subtitle">
+          Servicios ficticios pensados para una empresa moderna de automatización industrial.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+          <article class="card service-card h-100">
+            <img src="img/service-plc.svg" class="card-img-top" alt="Cuadro de control con PLC industrial">
+            <div class="card-body">
+              <span class="service-number">01</span>
+              <h3 class="h5 card-title">Programación de PLC</h3>
+              <p class="card-text">Control de maquinaria, cintas transportadoras, sensores, variadores y sistemas de seguridad.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+          <article class="card service-card h-100">
+            <img src="img/service-robot.svg" class="card-img-top" alt="Robot industrial colaborativo trabajando en una célula automatizada">
+            <div class="card-body">
+              <span class="service-number">02</span>
+              <h3 class="h5 card-title">Robótica colaborativa</h3>
+              <p class="card-text">Integración de robots para montaje, empaquetado, manipulación y tareas repetitivas.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+          <article class="card service-card h-100">
+            <img src="img/service-scada.svg" class="card-img-top" alt="Pantalla de supervisión SCADA con gráficas de producción">
+            <div class="card-body">
+              <span class="service-number">03</span>
+              <h3 class="h5 card-title">Sistemas SCADA</h3>
+              <p class="card-text">Pantallas de supervisión, alarmas, históricos de producción y paneles de control industrial.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+          <article class="card service-card h-100">
+            <img src="img/service-iot.svg" class="card-img-top" alt="Red de sensores IoT conectados a una plataforma industrial">
+            <div class="card-body">
+              <span class="service-number">04</span>
+              <h3 class="h5 card-title">IoT industrial</h3>
+              <p class="card-text">Sensores de vibración, temperatura y consumo para mantenimiento predictivo y análisis energético.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soluciones -->
+  <section id="soluciones" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-kicker">Productos y soluciones</p>
+        <h2 class="section-title">Paquetes tecnológicos GreenIndus</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="solution-card">
+            <div class="solution-icon">🌱</div>
+            <h3>EcoControl Box</h3>
+            <p>Cuadro de control inteligente con PLC, protecciones, comunicación industrial y monitorización energética.</p>
+            <ul>
+              <li>Control de motores</li>
+              <li>Lectura de sensores</li>
+              <li>Registro de alarmas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="solution-card featured">
+            <div class="solution-icon">📊</div>
+            <h3>GreenSCADA Panel</h3>
+            <p>Panel visual de supervisión para controlar líneas de producción y consultar datos en tiempo real.</p>
+            <ul>
+              <li>Alarmas visuales</li>
+              <li>Gráficas de producción</li>
+              <li>Históricos de mantenimiento</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="solution-card">
+            <div class="solution-icon">🤖</div>
+            <h3>RoboCell Smart</h3>
+            <p>Célula robotizada ficticia para empaquetado, clasificación, paletizado y manipulación de piezas.</p>
+            <ul>
+              <li>Robot colaborativo</li>
+              <li>Visión artificial</li>
+              <li>Parada de seguridad</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section id="proceso" class="section-padding soft-bg">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-kicker">Método de trabajo</p>
+        <h2 class="section-title">Del problema industrial a la solución final</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>1</span>
+          <h3>Análisis</h3>
+          <p>Estudiamos el proceso, los tiempos de parada y las necesidades de automatización.</p>
+        </div>
+        <div class="timeline-item">
+          <span>2</span>
+          <h3>Diseño</h3>
+          <p>Proponemos arquitectura de control, sensores, comunicaciones y pantallas de supervisión.</p>
+        </div>
+        <div class="timeline-item">
+          <span>3</span>
+          <h3>Integración</h3>
+          <p>Montamos la solución, programamos el PLC y configuramos el sistema SCADA.</p>
+        </div>
+        <div class="timeline-item">
+          <span>4</span>
+          <h3>Validación</h3>
+          <p>Probamos el sistema y dejamos una documentación ficticia para el mantenimiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-kicker">Casos de éxito ficticios</p>
+        <h2 class="section-title">Proyectos realizados</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <article class="project-card">
+            <img src="img/project-line.svg" class="img-fluid" alt="Línea de empaquetado automatizada">
+            <div class="project-content">
+              <span class="tag">Automatización</span>
+              <h3>Línea automática de empaquetado</h3>
+              <p><strong>Problema:</strong> retrasos por clasificación manual de cajas.</p>
+              <p><strong>Solución:</strong> sensores, PLC, cinta transportadora y panel HMI.</p>
+              <p><strong>Resultado:</strong> reducción ficticia del 30% en tiempos de ciclo.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-lg-6">
+          <article class="project-card">
+            <img src="img/project-energy.svg" class="img-fluid" alt="Panel de eficiencia energética industrial">
+            <div class="project-content">
+              <span class="tag">Eficiencia energética</span>
+              <h3>Monitorización energética de planta</h3>
+              <p><strong>Problema:</strong> falta de datos sobre consumo de motores.</p>
+              <p><strong>Solución:</strong> sensores IoT, dashboard SCADA y alertas automáticas.</p>
+              <p><strong>Resultado:</strong> detección ficticia de consumos anómalos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-padding soft-bg">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-kicker">FAQ</p>
+        <h2 class="section-title">Preguntas frecuentes</h2>
+      </div>
+
+      <div class="accordion custom-accordion" id="accordionFAQ">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqUno" aria-expanded="true" aria-controls="faqUno">
+              ¿La empresa es real?
+            </button>
+          </h3>
+          <div id="faqUno" class="accordion-collapse collapse show" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+              No. GreenIndus Control es una empresa inventada para una práctica académica.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqDos" aria-expanded="false" aria-controls="faqDos">
+              ¿Qué tecnologías usa esta página?
+            </button>
+          </h3>
+          <div id="faqDos" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+              HTML, CSS, Bootstrap mediante CDN y JavaScript básico para interacciones.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTres" aria-expanded="false" aria-controls="faqTres">
+              ¿Se han usado datos reales?
+            </button>
+          </h3>
+          <div id="faqTres" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+              No. Todos los datos, proyectos, correos, teléfonos y direcciones son ficticios.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section-padding contact-section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5">
+          <p class="section-kicker">Contacto</p>
+          <h2 class="section-title">Solicita una propuesta ficticia</h2>
+          <p>
+            Completa el formulario para simular una solicitud de presupuesto industrial.
+            El formulario no envía datos reales, solo muestra una confirmación con JavaScript.
+          </p>
+
+          <div class="contact-info">
+            <p><strong>Dirección:</strong> Parque Tecnológico Verde, Nave 8, 47000 Valladolid</p>
+            <p><strong>Email:</strong> contacto@greenindus-ficticia.com</p>
+            <p><strong>Teléfono:</strong> 900 456 789</p>
+            <p><strong>Horario:</strong> Lunes a viernes, 8:00 - 17:00</p>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form id="formularioContacto" class="contact-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" id="nombre" class="form-control" placeholder="Tu nombre" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="correo" class="form-label">Correo electrónico</label>
+                <input type="email" id="correo" class="form-control" placeholder="ejemplo@correo.com" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="empresa" class="form-label">Empresa</label>
+                <input type="text" id="empresa" class="form-control" placeholder="Empresa ficticia">
+              </div>
+
+              <div class="col-md-6">
+                <label for="consulta" class="form-label">Tipo de consulta</label>
+                <select id="consulta" class="form-select" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Programación de PLC</option>
+                  <option>Robótica industrial</option>
+                  <option>Sistema SCADA</option>
+                  <option>IoT industrial</option>
+                  <option>Proyecto completo</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea id="mensaje" class="form-control" rows="5" maxlength="300" placeholder="Describe brevemente la necesidad industrial" required></textarea>
+                <small id="contador" class="form-text">0 / 300 caracteres</small>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-success btn-lg">Enviar solicitud</button>
+                <p id="respuestaFormulario" class="mt-3 fw-bold" aria-live="polite"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer text-white">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6">
+          <h2 class="h5 mb-1">GreenIndus Control</h2>
+          <p class="mb-0">Automatización industrial sostenible. Empresa ficticia.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-0">Web realizada para una práctica académica. No corresponde a una empresa real.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Volver arriba">↑</button>
+
+  <!-- Bootstrap JS y JavaScript propio -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
